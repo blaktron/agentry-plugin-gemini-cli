@@ -19,4 +19,4 @@ Then run `/agentry:setup`.
 The extension adds the `agentry` skill, the commands
 `/agentry:find`, `/agentry:new`, `/agentry:run`, `/agentry:setup`, `/agentry:sign-in` and the Agentry MCP server
 0.7.39, bundled in `server/`. Signing in stays in your terminal
-(`agentry login`). Documentation: https://docs.secureagentry.net/agentry/mcp/. Privacy: https://secureagentry.net/privacy.
+(`agentry login`). Documentation: https://docs.secureagentry.net/agentry/plugins/. Privacy: https://secureagentry.net/privacy.
